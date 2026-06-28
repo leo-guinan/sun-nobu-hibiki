@@ -1,0 +1,382 @@
+{
+  "id": "sun-nobu-hibiki",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@nobu_hibiki Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_8639391bbf76",
+    "display_name": "nobu_hibiki",
+    "user_id": "@nobu_hibiki",
+    "description": "Community Archive-derived proof-of-search sun for @nobu_hibiki.",
+    "document_count": 74440,
+    "word_count": 1092093,
+    "active_days": 1359,
+    "emissions": [
+      "Good",
+      "Think",
+      "Things",
+      "Don",
+      "Want",
+      "Know"
+    ],
+    "generated_at": "2026-06-28T22:07:07.054514+00:00",
+    "color": "#f59e0b",
+    "mass": 13.904
+  },
+  "planets": [
+    {
+      "id": "planet_6eddaadb86d8",
+      "name": "Good",
+      "summary": "Archive cluster around good: 65661 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "amirism_",
+        "time",
+        "need",
+        "now"
+      ],
+      "artifacts": [
+        {
+          "id": "art_c8a424532603",
+          "title": "Good receipt from 2024-08-17",
+          "excerpt": "God I love the vibe of this video so much!! https://t.co/QaVNJEt1yb",
+          "source_document_id": "1824657739626450992",
+          "timestamp": "2024-08-17T04:01:20+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1824657739626450992",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, amirism_, time, need."
+        },
+        {
+          "id": "art_6332cffc6ece",
+          "title": "Good receipt from 2023-12-19",
+          "excerpt": "Ada-ada aja kelakuan Gen Z https://t.co/nlnd6Grksd",
+          "source_document_id": "1736935403289268256",
+          "timestamp": "2023-12-19T02:24:05+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1736935403289268256",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, amirism_, time, need."
+        },
+        {
+          "id": "art_612a13d19394",
+          "title": "Good receipt from 2023-12-03",
+          "excerpt": "Indonesian as a second language is hard to do because everyone in Indonesia speak Indonesian as their second language.",
+          "source_document_id": "1731123392244539565",
+          "timestamp": "2023-12-03T01:29:14+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1731123392244539565",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, amirism_, time, need."
+        },
+        {
+          "id": "art_08ae4cbb84b3",
+          "title": "Good receipt from 2024-01-07",
+          "excerpt": "\"kita duduk, kita buka-bukaan\" a thousand fanfics spawns from this statement alone.",
+          "source_document_id": "1743995678559539644",
+          "timestamp": "2024-01-07T13:59:06+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1743995678559539644",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, amirism_, time, need."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_bda304497515",
+      "proof_score": 1,
+      "mass": 40.847,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_05384eb2c6d6",
+      "name": "Think",
+      "summary": "Archive cluster around think: 2568 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "don",
+        "things",
+        "thing",
+        "want"
+      ],
+      "artifacts": [
+        {
+          "id": "art_7cd27aa4c7af",
+          "title": "Think receipt from 2023-09-13",
+          "excerpt": "It has been a little bit over a year since the first Nobuparty. Many things has happened, connections was made, some were lost, some blossomed into something else.\n\nIs it time to move on?\n\nI don't know. Help me think about it. Come to the Nobuparty! https://t.co/uuFAODUjIL https://t.co/ATCgNyY95r",
+          "source_document_id": "1701935220315025497",
+          "timestamp": "2023-09-13T12:25:51+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1701935220315025497",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, things, thing."
+        },
+        {
+          "id": "art_9d93542616b6",
+          "title": "Think receipt from 2022-09-14",
+          "excerpt": "I think I might need a constant reminder from older friends that I'm still 21 and I need to do weirder riskier shit in order not to get stuck in this rut of \"I'm at the end of my uni years and need to prepare for a career\" that keeps happening whenever I interact with uni peps.",
+          "source_document_id": "1570020001758969856",
+          "timestamp": "2022-09-14T12:01:52+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1570020001758969856",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, things, thing."
+        },
+        {
+          "id": "art_698ff20b52bb",
+          "title": "Think receipt from 2022-11-07",
+          "excerpt": "I think the best thing anyone could do when I'm sad is to give me a hug and get me to do something else with them. Like, just get me to follow you around doing groceries or just to sit around while you cook dinner at your place. Something to get me not alone.",
+          "source_document_id": "1589586915179008001",
+          "timestamp": "2022-11-07T11:53:48+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1589586915179008001",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, things, thing."
+        },
+        {
+          "id": "art_197055957219",
+          "title": "Think receipt from 2023-11-25",
+          "excerpt": "I think my generation went insane trying to grasp at subtext in the infinite information density we live in.",
+          "source_document_id": "1728333946839285991",
+          "timestamp": "2023-11-25T08:44:58+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1728333946839285991",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, things, thing."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_162acce31af9",
+      "proof_score": 1,
+      "mass": 34.041,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_d30a6ca81246",
+      "name": "Things",
+      "summary": "Archive cluster around things: 2004 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "things",
+        "want",
+        "don",
+        "doing",
+        "know"
+      ],
+      "artifacts": [
+        {
+          "id": "art_ed19b42ed20e",
+          "title": "Things receipt from 2024-01-13",
+          "excerpt": "Now this is how you get people to do the things you want them to do on the age of tiktok. https://t.co/OOPqIX3AEk",
+          "source_document_id": "1746247559050645613",
+          "timestamp": "2024-01-13T19:07:16+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1746247559050645613",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, want, don, doing."
+        },
+        {
+          "id": "art_c0335c50a8b7",
+          "title": "Things receipt from 2021-01-30",
+          "excerpt": "💯DO 100 INTERESTING THINGS, SOMETIMES 100 TIMES💯\n\ninspired by @visakanv, as a way to be more active and have more initiative imma do 100 interesting things, and maybe some of those interesting things i'll do 100 times! https://t.co/Q7nBrz8K5u",
+          "source_document_id": "1355663148934602753",
+          "timestamp": "2021-01-30T23:44:16+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1355663148934602753",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, want, don, doing."
+        },
+        {
+          "id": "art_d3ea5e8a3211",
+          "title": "Things receipt from 2022-02-07",
+          "excerpt": "Is it possible to want things without expecting them to happen?",
+          "source_document_id": "1490721426961174532",
+          "timestamp": "2022-02-07T16:17:39+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1490721426961174532",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, want, don, doing."
+        },
+        {
+          "id": "art_9150b0f8f410",
+          "title": "Things receipt from 2022-07-27",
+          "excerpt": "I'm still in shock whenever anyone says the things I post on twitter helps them I'm literally just here being sad and vulnerable without even being coherent.",
+          "source_document_id": "1552324914992263169",
+          "timestamp": "2022-07-27T16:07:55+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1552324914992263169",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, want, don, doing."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_0b62cf10b177",
+      "proof_score": 1,
+      "mass": 33.452,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_5198ed2e08fe",
+      "name": "Don",
+      "summary": "Archive cluster around don: 1789 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "want",
+        "really",
+        "feel"
+      ],
+      "artifacts": [
+        {
+          "id": "art_026be670eb15",
+          "title": "Don receipt from 2022-07-28",
+          "excerpt": "Why don't people just be more vulnerable and tell the truth to each other lol",
+          "source_document_id": "1552590830845960192",
+          "timestamp": "2022-07-28T09:44:34+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1552590830845960192",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, really."
+        },
+        {
+          "id": "art_1d89bcd746c2",
+          "title": "Don receipt from 2022-09-07",
+          "excerpt": "Is it okay if I don't do anything meaningful in my life?",
+          "source_document_id": "1567368382999326721",
+          "timestamp": "2022-09-07T04:25:17+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1567368382999326721",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, really."
+        },
+        {
+          "id": "art_f38b0b0e6428",
+          "title": "Don receipt from 2022-01-21",
+          "excerpt": "Does anyone feel like they were born to lead, but don't want to?\n\nSomething like situations constantly puts you in a position of leadership because of something (usually by caring a lot about something)?",
+          "source_document_id": "1484490878831919104",
+          "timestamp": "2022-01-21T11:39:40+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1484490878831919104",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, really."
+        },
+        {
+          "id": "art_a1bb18b6d2e2",
+          "title": "Don receipt from 2022-09-07",
+          "excerpt": "Is it okay if I don't reach the potential people see in me?",
+          "source_document_id": "1567368455137169409",
+          "timestamp": "2022-09-07T04:25:34+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1567368455137169409",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, really."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_d2f962be224b",
+      "proof_score": 1,
+      "mass": 32.458,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_cd7ac3e712a3",
+      "name": "Want",
+      "summary": "Archive cluster around want: 1374 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "want",
+        "know",
+        "really",
+        "something",
+        "dont"
+      ],
+      "artifacts": [
+        {
+          "id": "art_d9ae36760076",
+          "title": "Want receipt from 2023-04-24",
+          "excerpt": "[whisper] i feel like a lot of my issues in the last 5-7 years is finding ways to accept that i'm not one of the natural greats and therefore if i want to keep hanging out with them i gotta find something to devote my life to.",
+          "source_document_id": "1650555553008037911",
+          "timestamp": "2023-04-24T17:41:24+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1650555553008037911",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, know, really, something."
+        },
+        {
+          "id": "art_962fbe54860f",
+          "title": "Want receipt from 2022-08-31",
+          "excerpt": "When I say I want to level up my housewife skills I'm not kidding and I'm doing it on all axis. https://t.co/tkBEm8CaM1",
+          "source_document_id": "1564956806279233536",
+          "timestamp": "2022-08-31T12:42:32+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1564956806279233536",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, know, really, something."
+        },
+        {
+          "id": "art_17b58d25ad15",
+          "title": "Want receipt from 2022-09-07",
+          "excerpt": "Is it okay if I go and talk to people if I want to?",
+          "source_document_id": "1567369600010186752",
+          "timestamp": "2022-09-07T04:30:07+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1567369600010186752",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, know, really, something."
+        },
+        {
+          "id": "art_8008ef994823",
+          "title": "Want receipt from 2021-04-18",
+          "excerpt": "AAAAAAAAAAAAAAAAAAAAAAAAAAA I WANT TO CUDDLEEEEEEEEEE",
+          "source_document_id": "1383801290711396352",
+          "timestamp": "2021-04-18T15:15:12+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1383801290711396352",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, know, really, something."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_85ed1e1e3cc0",
+      "proof_score": 1,
+      "mass": 31.776,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_cebdd78b6dd3",
+      "name": "Know",
+      "summary": "Archive cluster around know: 1044 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "know",
+        "dont",
+        "way",
+        "only",
+        "really"
+      ],
+      "artifacts": [
+        {
+          "id": "art_e8b95bb24b70",
+          "title": "Know receipt from 2021-12-24",
+          "excerpt": "Didn't know there's a filipino girlgroup called Bini. https://t.co/HeBPlDKVby",
+          "source_document_id": "1474250403524923393",
+          "timestamp": "2021-12-24T05:27:41+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1474250403524923393",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, dont, way, only."
+        },
+        {
+          "id": "art_5ed3ea29511a",
+          "title": "Know receipt from 2023-08-19",
+          "excerpt": "H-7 reminder of the Nobuparty next week, but also letting y'all know that WE'RE GONNA HAVE A POOL IN THE HOUSE SO BRING YOUR SWIMSUITS!! https://t.co/BCkH1osSCD https://t.co/BpVpDgRHQt",
+          "source_document_id": "1692889496952672625",
+          "timestamp": "2023-08-19T13:21:23+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1692889496952672625",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, dont, way, only."
+        },
+        {
+          "id": "art_10227ffb79aa",
+          "title": "Know receipt from 2021-04-16",
+          "excerpt": "this is giving me jeebers in multiple ways. i know compliments are strong, but not this strong. \n\ni too wanna practice. reply and i will honestly compliment you! https://t.co/moR9D0QX08",
+          "source_document_id": "1383099848245665794",
+          "timestamp": "2021-04-16T16:47:55+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1383099848245665794",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, dont, way, only."
+        },
+        {
+          "id": "art_ad6ab9c71871",
+          "title": "Know receipt from 2022-05-13",
+          "excerpt": "Waiting on hot water for coffee. I'm really scared looking at how my friends, not just the general populous, act and talk about others that are deemed more famous/viral. It's so ruthless and feral, devoid of humanity. How am I supposed to know that they won't do the same to me?",
+          "source_document_id": "1525005859494973441",
+          "timestamp": "2022-05-13T06:51:44+00:00",
+          "url": "https://x.com/nobu_hibiki/status/1525005859494973441",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, dont, way, only."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_dd534436fbe6",
+      "proof_score": 1,
+      "mass": 30.849,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
